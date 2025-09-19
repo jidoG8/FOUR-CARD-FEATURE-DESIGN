@@ -5,17 +5,17 @@ This is a solution to the [Four card feature section challenge on Frontend Mento
 ## Table of contents
 
 - [Frontend Mentor - Four card feature section solution](#frontend-mentor---four-card-feature-section-solution)
-	- [Table of contents](#table-of-contents)
-	- [Overview](#overview)
-		- [The challenge](#the-challenge)
-		- [Screenshot](#screenshot)
-		- [Links](#links)
-	- [My process](#my-process)
-		- [Built with](#built-with)
-		- [What I learned](#what-i-learned)
-		- [Continued development](#continued-development)
-		- [Useful resources](#useful-resources)
-	- [Author](#author)
+  - [Table of contents](#table-of-contents)
+  - [Overview](#overview)
+    - [The challenge](#the-challenge)
+    - [Screenshot](#screenshot)
+    - [Links](#links)
+  - [My process](#my-process)
+    - [Built with](#built-with)
+    - [What I learned](#what-i-learned)
+    - [Continued development](#continued-development)
+    - [Useful resources](#useful-resources)
+  - [Author](#author)
 
 ## Overview
 
@@ -26,12 +26,14 @@ Users should be able to:
 - View the optimal layout for the site depending on their device's screen size
 
 ### Screenshot
+
 ![DESKTOP-VIEW](image-4.png)
 ![MOBILE-VIEW](image-5.png)
+
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [View the source code.](https://github.com/jidoG8/FOUR-CARD-FEATURE-DESIGN.git)
+- Live Site URL: [Checkout the live preview.](https://jidog8.github.io/FOUR-CARD-FEATURE-DESIGN/)
 
 ## My process
 
